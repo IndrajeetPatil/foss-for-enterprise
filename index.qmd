@@ -36,7 +36,7 @@ author-meta: "Indrajeet Patil"
 date-meta: "2025-12-05"
 lang: "en"
 dir: "ltr"
-image: "media/dependency.webp"
+image: "media/social-media-card.png"
 image-alt: "FOSS for Enterprise - Software dependency illustration from xkcd"
 canonical-url: "https://www.indrapatil.com/foss-for-enterprise/"
 jupyter: python3
