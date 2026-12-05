@@ -2,9 +2,7 @@
 
 [![Build and Deploy Presentation](https://github.com/IndrajeetPatil/foss-for-enterprise/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/foss-for-enterprise/actions/workflows/build-presentation.yaml)
 
-This presentation provides a comprehensive overview of Free and Open Source Software (FOSS) for enterprise use, focusing on inbound FOSS consumption.
-
-## Topics Covered
+This presentation provides a comprehensive overview of Free and Open Source Software (FOSS) for enterprise use, focusing on **inbound FOSS** (using open-source software in your products; outbound FOSS is out of scope):
 
 - **FOSS Movement**: Free Software Foundation vs. Open Source Initiative
 - **Software Licences**: Understanding reciprocal (copyleft) vs. permissive licences
@@ -21,76 +19,23 @@ The slides can be seen here:<br>
 <img src="media/dependency.webp" alt="FOSS for Enterprise - Dependency" width="500"/>
 </a>
 
-## Scope
+## Running locally
 
-This presentation focuses on **inbound FOSS** (using open source software in your products).
-
-**Outbound FOSS** (releasing your software as open source) is out of scope.
-
-## Development
-
-This project uses Python 3.15 (see `.python-version`) with [uv](https://docs.astral.sh/uv/) for dependency management, [Quarto](https://quarto.org/) for rendering slides, and [just](https://github.com/casey/just) as a command runner.
-
-### Prerequisites
-
-```bash
-# Install just (macOS)
-brew install just
-```
-
-### Setup
+Install [uv](https://docs.astral.sh/uv/), [Quarto](https://quarto.org/), and [just](https://github.com/casey/just) (`brew install just` on macOS), then install the dependencies and preview the slides locally:
 
 ```bash
 just install
+just preview
 ```
 
-### Just Commands
+## Acknowledgements
 
-```bash
-just help     # Show all available commands
-just install  # Install Python dependencies and Quarto extensions
-just update   # Update Python dependencies
-just render   # Render slides to HTML
-just preview  # Start a live preview with auto-reload
-just open     # Alias for preview (live-reload dev server over localhost)
-just clean    # Remove generated files and caches
-just check    # Check the Quarto and Python setup
-just axe      # Preview with an accessibility report slide
-just          # Install dependencies and start live-reload preview
-```
+The dependency illustration in the title slide is from [xkcd #2347: Dependency](https://xkcd.com/2347/) by Randall Munroe, licensed under [Creative Commons Attribution-NonCommercial 2.5 License](https://creativecommons.org/licenses/by-nc/2.5/). Other third-party images, book covers, and logos remain the property of their respective owners and are included for commentary and attribution.
 
-Quarto commands run through `uv run`, which syncs the locked environment and makes
-the project Python interpreter available automatically.
+## Licence
 
-`just axe` opts into the `_quarto-a11y.yml` profile for local accessibility audits.
-Normal renders and deployments do not include the axe checker or report slide.
-Preview options can be forwarded, for example `just axe --no-browser --port 4200`.
-
-### Accessibility
-
-`just install` and the shared CI workflow install the latest
-[`quarto-revealjs-a11y`](https://github.com/mcanouil/quarto-revealjs-a11y) directly
-from upstream with `quarto add mcanouil/quarto-revealjs-a11y --no-prompt`.
-The extension handles browser zoom, slide isolation, focus indicators, link
-underlines, reduced motion, and screen-reader announcements.
-
-Run `just install` again after `just clean`, which removes installed extensions.
-
-The `accessibility.html` helper handles scrollable code, slide-menu focus,
-and vertical-slide semantics. The extension's slide-menu patch and accessibility
-settings panel are disabled because they introduce ARIA and contrast failures.
-
-Use `just axe` to inspect slides, fragments, and menu panels in presentation and
-scroll views. Normal builds omit the axe checker.
-
-### Read aloud
-
-Requires Quarto 1.11.9 or newer. `just install` installs the [Read Aloud extension](https://github.com/IndrajeetPatil/quarto-read-aloud). Select the speaker icon to hear the current slide’s notes, or the stop icon to cancel. Changing slides also stops speech. Voice availability depends on your browser and operating system.
+Repository-authored material is released under the [CC0 1.0 Universal](LICENSE) licence. Third-party images, book covers, and logos keep their own licences and terms.
 
 ## Feedback
 
 Feedback and suggestions are welcome in [the issue tracker](https://github.com/IndrajeetPatil/foss-for-enterprise/issues).
-
-## Acknowledgements
-
-The dependency illustration in the title slide is from [xkcd #2347: Dependency](https://xkcd.com/2347/) by Randall Munroe, licensed under [Creative Commons Attribution-NonCommercial 2.5 License](https://creativecommons.org/licenses/by-nc/2.5/).
