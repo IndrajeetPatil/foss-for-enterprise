@@ -3,7 +3,7 @@ version: alpha
 name: FOSS for Enterprise
 description: >-
   Dracula-themed enterprise presentation design: deep purple-slate canvas,
-  vibrant pastel accents, high-contrast link styling, and SVG icon masks.
+  vibrant pastel accents, and high-contrast link styling.
 colors:
   primary: "#bd93f9"
   bg-canvas: "#282a36"
@@ -99,7 +99,6 @@ The theme format is Quarto RevealJS (`theme: dracula`). Custom styles are define
 
 - **Cards:** Fenced divs styled with `background-color: #44475a` and 8px border-radius for structured information cards.
 - **Callouts:** Standard Quarto callouts styled to inherit dark Dracula palettes with increased code font size (`0.75em`).
-- **Icons:** SVG mask icons (`.deck-icon`) using Font Awesome Free paths rendered in `currentColor`.
 
 ## Do's and Don'ts
 

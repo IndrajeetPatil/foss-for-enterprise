@@ -10,4 +10,4 @@ project:
     - llms-full.txt
     - .well-known/llms.txt
     - .well-known/llms-full.txt
-    - media/dependency.webp
+    - media/social-media-card.png
