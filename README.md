@@ -1,6 +1,6 @@
 # FOSS for Enterprise
 
-[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/foss-for-enterprise/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/foss-for-enterprise/actions/workflows/build-presentation.yaml)
+[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/foss-for-enterprise/actions/workflows/build-presentation-python.yaml/badge.svg)](https://github.com/IndrajeetPatil/foss-for-enterprise/actions/workflows/build-presentation-python.yaml)
 
 This presentation provides a comprehensive overview of Free and Open Source Software (FOSS) for enterprise use, focusing on **inbound FOSS** (using open-source software in your products; outbound FOSS is out of scope):
 
