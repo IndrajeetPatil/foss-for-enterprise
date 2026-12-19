@@ -28,7 +28,12 @@ format:
 execute:
   echo: true
   eval: false
-keywords: ["FOSS", "open-source", "enterprise", "software-licensing", "security"]
+keywords:
+  - "FOSS"
+  - "open-source"
+  - "enterprise"
+  - "software-licensing"
+  - "security"
 description-meta: "Understanding Free and Open Source Software for enterprise: licences, risks, and automated tools for managing open source dependencies."
 license: "CC0 1.0 Universal"
 pagetitle: "FOSS for Enterprise"
